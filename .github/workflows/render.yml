@@ -2,7 +2,7 @@ name: Render videos
 on:
   workflow_dispatch:
   push:
-    paths: ['videos/**', 'render.py', 'scenes.py', '.github/workflows/render.yml']
+    paths: ['videos/**', 'render.py', 'scenes.py', 'skit.py', '.github/workflows/render.yml']
 permissions:
   contents: write
 jobs:

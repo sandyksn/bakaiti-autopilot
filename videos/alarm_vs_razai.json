@@ -1,0 +1,102 @@
+{
+ "name": "alarm_vs_razai",
+ "title": "ALARM vs RAZAI",
+ "bg": "night",
+ "chars": [
+  "alarm",
+  "blanket"
+ ],
+ "names": [
+  "Alarm",
+  "Razai"
+ ],
+ "pitch": [
+  1.18,
+  0.92
+ ],
+ "scenes": [
+  [
+   "",
+   "UTHOOO! 6 baj gaye!",
+   "उठोओओ! छह बज गए!",
+   "hm_omega",
+   0,
+   "angry",
+   "shock",
+   "ring"
+  ],
+  [
+   "",
+   "Shhh... itna chillata kyun hai?",
+   "श्श्श... इतना चिल्लाता क्यों है?",
+   "hf_alpha",
+   1,
+   "smug",
+   "angry",
+   ""
+  ],
+  [
+   "",
+   "Isne kal raat GYM jaane ki kasam khayi thi!",
+   "इसने कल रात जिम जाने की कसम खाई थी!",
+   "hm_omega",
+   0,
+   "angry",
+   "smug",
+   ""
+  ],
+  [
+   "",
+   "Raat ki kasam subah valid nahi hoti",
+   "रात की कसम सुबह वैलिड नहीं होती।",
+   "hf_alpha",
+   1,
+   "smug",
+   "shock",
+   "boing"
+  ],
+  [
+   "",
+   "Main 5 minute mein phir bajunga!",
+   "मैं पाँच मिनट में फिर बजूँगा!",
+   "hm_omega",
+   0,
+   "angry",
+   "smug",
+   ""
+  ],
+  [
+   "",
+   "Beta, ye snooze button mera purana dost hai",
+   "बेटा, ये स्नूज़ बटन मेरा पुराना दोस्त है।",
+   "hf_alpha",
+   1,
+   "smug",
+   "shock",
+   "boing"
+  ],
+  [
+   "",
+   "NAHIIIII! Phir se so gaya!",
+   "नहींईईई! फिर से सो गया!",
+   "hm_omega",
+   0,
+   "cry",
+   "smug",
+   "fail"
+  ]
+ ],
+ "style": "skit",
+ "tune": [
+  330,
+  0.24,
+  [
+   1,
+   1,
+   1.5,
+   1.25,
+   2,
+   1.5
+  ]
+ ]
+}

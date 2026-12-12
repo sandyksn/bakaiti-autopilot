@@ -1,0 +1,102 @@
+{
+ "name": "battery_1_percent",
+ "title": "BATTERY 1%",
+ "bg": "room",
+ "chars": [
+  "phone",
+  "charger"
+ ],
+ "names": [
+  "Phone",
+  "Charger"
+ ],
+ "pitch": [
+  1.15,
+  0.9
+ ],
+ "scenes": [
+  [
+   "",
+   "Bhai... main ja raha hoon... sirf 1% bacha hai",
+   "भाई... मैं जा रहा हूँ... सिर्फ़ एक परसेंट बचा है।",
+   "hm_omega",
+   0,
+   "cry",
+   "normal",
+   "fail"
+  ],
+  [
+   "",
+   "Roz ka natak. Kal bhi yahi bola tha",
+   "रोज़ का नाटक। कल भी यही बोला था।",
+   "hf_alpha",
+   1,
+   "smug",
+   "cry",
+   ""
+  ],
+  [
+   "",
+   "Meri aakhri ichha... ek aur reel",
+   "मेरी आख़िरी इच्छा... एक और रील।",
+   "hm_omega",
+   0,
+   "cry",
+   "shock",
+   ""
+  ],
+  [
+   "",
+   "Usi reel ne toh teri ye haalat ki hai!",
+   "उसी रील ने तो तेरी ये हालत की है!",
+   "hf_alpha",
+   1,
+   "angry",
+   "cry",
+   "boing"
+  ],
+  [
+   "",
+   "Toh jaldi lag ja na mere andar!",
+   "तो जल्दी लग जा ना मेरे अंदर!",
+   "hm_omega",
+   0,
+   "angry",
+   "smug",
+   ""
+  ],
+  [
+   "",
+   "Lag toh jaaun... par switch kisne on karna hai?",
+   "लग तो जाऊँ... पर स्विच किसने ऑन करना है?",
+   "hf_alpha",
+   1,
+   "smug",
+   "shock",
+   "ding"
+  ],
+  [
+   "",
+   "MUMMYYYYY!",
+   "मम्मीईईई!",
+   "hm_omega",
+   0,
+   "shock",
+   "smug",
+   "ring"
+  ]
+ ],
+ "style": "skit",
+ "tune": [
+  330,
+  0.24,
+  [
+   1,
+   1,
+   1.5,
+   1.25,
+   2,
+   1.5
+  ]
+ ]
+}

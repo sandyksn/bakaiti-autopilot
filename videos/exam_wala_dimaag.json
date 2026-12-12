@@ -1,0 +1,102 @@
+{
+ "name": "exam_wala_dimaag",
+ "title": "EXAM HALL MEIN DIMAAG",
+ "bg": "study",
+ "chars": [
+  "student",
+  "brain"
+ ],
+ "names": [
+  "Student",
+  "Dimaag"
+ ],
+ "pitch": [
+  1.08,
+  1.25
+ ],
+ "scenes": [
+  [
+   "",
+   "Dimaag bhai, jaldi! Pehla answer batao",
+   "दिमाग भाई, जल्दी! पहला आंसर बताओ।",
+   "hm_omega",
+   0,
+   "shock",
+   "smug",
+   ""
+  ],
+  [
+   "",
+   "Answer? 2011 wale gaane ke poore lyrics de sakta hoon",
+   "आंसर? दो हज़ार ग्यारह वाले गाने के पूरे लिरिक्स दे सकता हूँ।",
+   "hf_alpha",
+   1,
+   "smug",
+   "shock",
+   ""
+  ],
+  [
+   "",
+   "Gaana nahi! Jo raat ko padha tha!",
+   "गाना नहीं! जो रात को पढ़ा था!",
+   "hm_omega",
+   0,
+   "angry",
+   "smug",
+   ""
+  ],
+  [
+   "",
+   "Raat ko tumne padha nahi, highlight kiya tha",
+   "रात को तुमने पढ़ा नहीं, हाईलाइट किया था।",
+   "hf_alpha",
+   1,
+   "smug",
+   "shock",
+   "boing"
+  ],
+  [
+   "",
+   "Kuch toh yaad hoga?",
+   "कुछ तो याद होगा?",
+   "hm_omega",
+   0,
+   "cry",
+   "normal",
+   ""
+  ],
+  [
+   "",
+   "Haan! Page ke kone mein chai ka daag tha",
+   "हाँ! पेज के कोने में चाय का दाग था।",
+   "hf_alpha",
+   1,
+   "normal",
+   "cry",
+   "ding"
+  ],
+  [
+   "",
+   "Bas. Agle saal milte hain",
+   "बस। अगले साल मिलते हैं।",
+   "hm_omega",
+   0,
+   "cry",
+   "smug",
+   "fail"
+  ]
+ ],
+ "style": "skit",
+ "tune": [
+  330,
+  0.24,
+  [
+   1,
+   1,
+   1.5,
+   1.25,
+   2,
+   1.5
+  ]
+ ]
+}
