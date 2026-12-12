@@ -3,4 +3,6 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-sun_8_minute 23.8 s OK
+alarm_vs_razai 25.1 s OK
+battery_1_percent 26.8 s OK
+exam_wala_dimaag 24.6 s OK
