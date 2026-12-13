@@ -1,0 +1,20 @@
+{"name":"business_cashflow","style":"flow","tune":[220,0.3,[1,1.5,1.25,1.5,1.125,1.25]],
+ "title":["BUSINESS MEIN","PAISE KA KHEL"],"hub":"Cash",
+ "names":["Bikri","Kharch","Bachat","Munafa","Udhaar","Cash"],
+ "panels":[
+  ["BIKRI HUI",[["Maal bika","ho gaya"],["Bill bana","ok"],["Paisa aaya?","abhi nahi"]]],
+  ["KHARCH NIKLA",[["Salary","pehle"],["Kiraya","har mahine"],["Bijli aur bill","jaldi"]]],
+  ["KUCH BACHAT",[["Kuch mahine ka kharch","rakho"],["Emergency fund","alag"],["Har mahine thoda","jodo"]]],
+  ["MUNAFA",[["Kaagaz par faayda","ok"],["Jeb mein paisa","alag baat"],["Dono dekho","samjho"]]],
+  ["UDHAAR",[["Customer ka payment","baaki"],["Kab aayega?","tareekh"],["Pakka wada?","likho"]]],
+  ["JEB KHAALI",[["Cash ka khatra","khatra"],["Kaam chal raha hai","chalu"],["Cash hi raja hai","sach"]]]],
+ "scenes":[
+  ["hub","SAWAAL","Munafa hai, phir bhi business band kyun hota hai?","मुनाफ़ा है, फिर भी बिज़नेस बंद क्यों हो जाता है?","hm_omega"],
+  ["team","JAWAAB: CASHFLOW","Jawab hai paise ka aana aur jaana. Ise cashflow kehte hain","जवाब है, पैसे का आना और जाना। इसे कैशफ़्लो कहते हैं।","hm_omega"],
+  [0,"01 · BIKRI","Maal bik gaya, par customer ka paisa abhi aaya hi nahi","माल बिक गया, पर ग्राहक का पैसा अभी आया ही नहीं।","hm_omega"],
+  [1,"02 · KHARCH","Salary, kiraya aur bill, ye paise pehle hi nikal jaate hain","सैलरी, किराया और बिल, ये पैसे पहले ही निकल जाते हैं।","hm_omega"],
+  [4,"03 · UDHAAR","Bahut saare business ka paisa udhaar mein atak jaata hai","बहुत से बिज़नेस का पैसा उधार में अटक जाता है।","hm_omega"],
+  [5,"04 · JEB KHAALI","Jeb khaali, par kaam abhi bhi chal raha hota hai","जेब खाली, पर काम अभी भी चल रहा होता है।","hm_omega"],
+  [2,"05 · BACHAT","Kuch mahine ka kharcha haath mein rakho, tabhi bachoge","कुछ महीने का खर्चा हाथ में रखो, तभी बचोगे।","hm_omega"],
+  ["all","PUNCHLINE","Munafa kaagaz par dikhta hai, cashflow sach bolta hai. Comment karo CASHFLOW","मुनाफ़ा कागज़ पर दिखता है, कैशफ़्लो सच बोलता है। कमेंट करो कैशफ़्लो।","hm_omega"]
+ ]}

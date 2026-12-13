@@ -8,9 +8,9 @@ import skit, screen, flow
 STYLES={'sun':(sun,'sun'),'venus':(venus,'venus'),'fish':(fish,'fish'),'chat':(chat,'chat')}
 tts=KPipeline(lang_code='h',repo_id='hexgrad/Kokoro-82M')
 
-def speak(text,voice):
+def speak(text,voice,speed=1.0):
     if not text: return np.zeros(0)
-    a=np.concatenate([np.asarray(r.audio) for r in tts(text,voice=voice,speed=1.05)])
+    a=np.concatenate([np.asarray(r.audio) for r in tts(text,voice=voice,speed=speed)])
     return resample_poly(a,2,1)  # 24 kHz -> 48 kHz
 
 def sfx(kind):
@@ -22,10 +22,10 @@ def sfx(kind):
 
 def render(path):
     v=json.load(open(path,encoding='utf-8')); name=v['name']; comic=v['style']=='skit'; app=v['style'] in ('screen','flow'); ui={'screen':screen,'flow':flow}.get(v['style']); fn,bg=(None,None) if comic or app else STYLES[v['style']]
-    voices=[speak(s[3],s[4]) if app else speak(s[2],s[3]) for s in v['scenes']]
+    voices=[speak(s[3],s[4],0.95) if app else speak(s[2],s[3]) for s in v['scenes']]
     if comic:  # shift pitch so each character sounds different
         voices=[resample_poly(a,100,int(100*v['pitch'][s[4]])) for a,s in zip(voices,v['scenes'])]
-    frames=[int(round(max(1.6 if comic else 2.0,len(a)/SR+(0.55 if comic else 0.45))*FPS)) for a in voices]
+    frames=[int(round((max(1.2,len(a)/SR+0.2) if app else max(1.6 if comic else 2.0,len(a)/SR+(0.55 if comic else 0.45)))*FPS)) for a in voices]
     total=sum(frames)/FPS
     if not 5<=total<=75: raise SystemExit(f'{name}: bad length {total:.1f}s')
     n=int(total*SR); mix=np.zeros(n); t=np.arange(n)/SR
