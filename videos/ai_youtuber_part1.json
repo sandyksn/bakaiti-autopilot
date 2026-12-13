@@ -1,0 +1,168 @@
+{
+ "name": "ai_youtuber_part1",
+ "style": "screen",
+ "badge": "PART 1",
+ "tune": [
+  220,
+  0.27,
+  [
+   1,
+   1.5,
+   1.25,
+   2
+  ]
+ ],
+ "scenes": [
+  [
+   "title",
+   [
+    "KYA",
+    "AI",
+    "= YouTuber?"
+   ],
+   "Kya AI akele POORA CHANNEL chala sakta hai? Humne try kiya",
+   "क्या ए आई अकेले पूरा चैनल चला सकता है? हमने आज़मा कर देखा।",
+   "hm_omega"
+  ],
+  [
+   "card",
+   {
+    "head": "Topics",
+    "rows": [
+     [
+      "Octopus ke 3 dil",
+      "Animal fact",
+      1
+     ],
+     [
+      "8 minute purani dhoop",
+      "Space fact",
+      1
+     ],
+     [
+      "Venus ka lamba din",
+      "Quiz",
+      1
+     ],
+     [
+      "Goldfish ki memory",
+      "Myth buster",
+      1
+     ]
+    ]
+   },
+   "Pehle AI ne TOPICS chune aur facts check kiye",
+   "पहले ए आई ने टॉपिक चुने, और फ़ैक्ट्स चेक किए।",
+   "hm_omega"
+  ],
+  [
+   "card",
+   {
+    "head": "Production",
+    "rows": [
+     [
+      "Script",
+      "Hinglish mein",
+      1
+     ],
+     [
+      "Voiceover",
+      "Free AI Hindi voice",
+      1
+     ],
+     [
+      "Video",
+      "Code se bana",
+      1
+     ]
+    ]
+   },
+   "Phir SCRIPT, Hindi voice aur video. Sab AI ne banaya",
+   "फिर स्क्रिप्ट, हिंदी आवाज़ और वीडियो। सब ए आई ने बनाया।",
+   "hm_omega"
+  ],
+  [
+   "card",
+   {
+    "head": "13 Dec, 10:00 AM",
+    "rows": [
+     [
+      "YouTube",
+      "Published",
+      1
+     ],
+     [
+      "Instagram",
+      "Published",
+      1
+     ],
+     [
+      "Facebook",
+      "Published",
+      1
+     ]
+    ]
+   },
+   "10 baje pehla video TEENO platforms par live",
+   "दस बजे पहला वीडियो तीनों प्लेटफ़ॉर्म पर लाइव हो गया।",
+   "hm_omega"
+  ],
+  [
+   "card",
+   {
+    "head": "Problems",
+    "rows": [
+     [
+      "Direct upload",
+      "Network ne block kiya",
+      0
+     ],
+     [
+      "GitHub repo",
+      "Private tha, link nahi chala",
+      0
+     ]
+    ]
+   },
+   "Par sab SMOOTH nahi tha. Upload atka, link fail hua",
+   "पर सब आसान नहीं था। अपलोड अटका, और लिंक फ़ेल हुआ।",
+   "hm_omega"
+  ],
+  [
+   "card",
+   {
+    "head": "Insaan ne kya kiya?",
+    "rows": [
+     [
+      "Accounts connect kiye",
+      "YouTube, Insta, Facebook",
+      1
+     ],
+     [
+      "Pehla video upload kiya",
+      "Haath se",
+      1
+     ],
+     [
+      "Final HAAN boli",
+      "Approval",
+      1
+     ]
+    ]
+   },
+   "Aur insaan? Accounts jode, upload kiya aur HAAN boli",
+   "और इंसान? अकाउंट जोड़े, पहली फ़ाइल अपलोड की, और हाँ बोली।",
+   "hm_omega"
+  ],
+  [
+   "cta",
+   [
+    "2",
+    "Views aayenge ya nahi?"
+   ],
+   "PART 2 mein dekhenge. FOLLOW kar lo",
+   "पार्ट दो में देखेंगे, व्यूज़ आते हैं या नहीं। फ़ॉलो कर लो।",
+   "hm_omega"
+  ]
+ ]
+}

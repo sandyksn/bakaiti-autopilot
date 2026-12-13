@@ -3,7 +3,7 @@ import json, sys, subprocess, wave, numpy as np
 from scipy.signal import resample_poly
 from kokoro import KPipeline
 from scenes import *
-import skit
+import skit, screen
 
 STYLES={'sun':(sun,'sun'),'venus':(venus,'venus'),'fish':(fish,'fish'),'chat':(chat,'chat')}
 tts=KPipeline(lang_code='h',repo_id='hexgrad/Kokoro-82M')
@@ -21,13 +21,13 @@ def sfx(kind):
     return .2*np.sin(2*np.pi*(330*t-170*t*t))*np.minimum(1,(.6-t)*8)  # fail
 
 def render(path):
-    v=json.load(open(path,encoding='utf-8')); name=v['name']; comic=v['style']=='skit'; fn,bg=(None,None) if comic else STYLES[v['style']]
-    voices=[speak(s[2],s[3]) for s in v['scenes']]
+    v=json.load(open(path,encoding='utf-8')); name=v['name']; comic=v['style']=='skit'; app=v['style']=='screen'; fn,bg=(None,None) if comic or app else STYLES[v['style']]
+    voices=[speak(s[3],s[4]) if app else speak(s[2],s[3]) for s in v['scenes']]
     if comic:  # shift pitch so each character sounds different
         voices=[resample_poly(a,100,int(100*v['pitch'][s[4]])) for a,s in zip(voices,v['scenes'])]
     frames=[int(round(max(1.6 if comic else 2.0,len(a)/SR+(0.55 if comic else 0.45))*FPS)) for a in voices]
     total=sum(frames)/FPS
-    if not 5<=total<=60: raise SystemExit(f'{name}: bad length {total:.1f}s')
+    if not 5<=total<=75: raise SystemExit(f'{name}: bad length {total:.1f}s')
     n=int(total*SR); mix=np.zeros(n); t=np.arange(n)/SR
     base,step,pat=v['tune']; k_=np.arange(int(SR*.3))/SR
     for k,at in enumerate(np.arange(0,total,step)):
@@ -52,9 +52,11 @@ def render(path):
         '-shortest','-movflags','+faststart',out],stdin=subprocess.PIPE)
     start=0
     for i,(s,nf) in enumerate(zip(v['scenes'],frames)):
-        dur=nf/FPS; sc=(dur,s[0],s[1]); a=voices[i]; peak=np.abs(a).max() if len(a) else 1
+        dur=nf/FPS; sc=None if app else (dur,s[0],s[1]); a=voices[i]; peak=np.abs(a).max() if len(a) else 1
         for k in range(nf):
-            if comic:
+            if app:
+                im=screen.draw(v,i,k/FPS,dur,start+k/FPS,total)
+            elif comic:
                 j=int((k/FPS-0.15)*SR); seg=a[max(0,j):max(0,j+SR//FPS)]
                 mouth=min(1,float(np.sqrt(np.mean(seg**2)))/peak*3.5) if len(seg) else 0.0
                 im=skit.draw(v,i,k/FPS,dur,start+k/FPS,mouth)
