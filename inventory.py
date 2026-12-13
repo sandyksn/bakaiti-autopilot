@@ -12,7 +12,7 @@ IDS = """1H2zyHYekjCGYvxlGdVXGKQFgWWVcLBTa
 1L-iJ6W_Z6w7O1EGQFlJlbbkPS6Vsn7L5""".split()
 for i in IDS:
     try:
-        files = gdown.download_folder(id=i, skip_download=True, quiet=True, remaining_ok=True)
+        files = gdown.download_folder(id=i, skip_download=True, quiet=True)
         files = files or []
         print("FOLDER", i, "files:", len(files))
         for f in files[:5]: print("   ", f.path)
