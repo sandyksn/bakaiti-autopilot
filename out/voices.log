@@ -1,0 +1,18 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+OK hf_alpha
+OK hf_beta
+OK hm_omega
+OK hm_psi
+[0;93m2026-12-13 12:57:53.936326813 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/bakaiti-autopilot/bakaiti-autopilot/voices.py:22: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice
+OK piper_priyamvada
+OK piper_pratham
+OK hi-IN-SwaraNeural
+OK hi-IN-MadhurNeural
+OK gtts
+DONE ['edge_hi-IN-MadhurNeural.mp3', 'edge_hi-IN-SwaraNeural.mp3', 'gtts_hi.mp3', 'kokoro_hf_alpha.mp3', 'kokoro_hf_beta.mp3', 'kokoro_hm_omega.mp3', 'kokoro_hm_psi.mp3', 'piper_pratham.mp3', 'piper_priyamvada.mp3']
