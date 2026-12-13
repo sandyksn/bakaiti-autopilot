@@ -1,0 +1,19 @@
+{"name":"railway_patthar_hook","style":"flow","tune":[262,0.3,[1,1.25,1.5,1.25,1.125,1.5]],
+ "title":["RAILWAY KE NEECHE","PATTHAR KYUN?"],"hub":"Track",
+ "names":["Paani","Patri","Bojh","Chatt","Zameen","Train"],
+ "panels":[
+  ["PANI NIKAALTA HAI",[["Patthar ke beech khaali jagah","nikas"],["Baarish ka paani","turant"],["Track kabhi doobta nahi","ok"]]],
+  ["PATRI TIKI RAHTI HAI",[["Sleeper ko pakad ke rakhta hai","pakad"],["Jhatke sahta hai","ok"],["Train ki gati mein","sthir"]]],
+  ["BOJH BAANTTA HAI",[["Train ka wazan phailta hai","failta"],["Zameen tak halka pahunchta hai","halka"],["Track tootne se bachta hai","bachat"]]],
+  ["SLEEPER KO TEKA",[["Lakdi ya concrete","teka"],["Seedha rakhta hai","seedha"],["Sathi cheez","bond"]]],
+  ["ZAMEEN PAR AASAAN",[["Nichli zameen ka sahaara","aadhar"],["Dheere-dheere dabta hai","dabta"],["Rukh badalta hai","badlaav"]]],
+  ["SAB SAATH MEIN",[["Chhote patthar","chhote"],["Badi zimmedari","bada"],["Track sabka kaam","team"]]]],
+ "scenes":[
+  ["hub","SAWAAL","Railway track ke neeche patthar kyun bichhaate hain?","Railway track ke neeche patthar kyun bichhaate hain?","hm_omega"],
+  ["team","6 KAAM, 1 TRACK","Chhote patthar, aur har kaam ek alag zimmedari","Chhote patthar, aur har kaam ek alag zimmedari.","hm_omega"],
+  [0,"01 · PANI NIKAALTA HAI","Patthar ke beech se baarish ka paani turant nikal jaata hai","Patthar ke beech se baarish ka paani turant nikal jaata hai.","hm_omega"],
+  [1,"02 · PATRI TIKI RAHTI HAI","Ye sleeper ko jagah par jaam ke rakhte hain","Ye sleeper ko jagah par jaam ke rakhte hain.","hm_omega"],
+  [2,"03 · BOJH BAANTTA HAI","Train ka wazan phailta hai, aur zameen tak halka pahunchta hai","Train ka wazan phailta hai, aur zameen tak halka pahunchta hai.","hm_omega"],
+  [4,"04 · ZAMEEN KA SAATHI","Neeche ki zameen par dheere-dheere dabkar sab sambhalta hai","Neeche ki zameen par dheere dheere dabkar sab sambhalta hai.","hm_omega"],
+  ["all","PUNCHLINE","Chhote patthar, badi zimmedari. Aisa hi dost bhi hota hai. Follow karo!","Chhote patthar, badi zimmedari. Aisa hi dost bhi hota hai. Follow karo!","hm_omega"]
+ ]}
