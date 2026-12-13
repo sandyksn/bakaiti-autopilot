@@ -13,9 +13,9 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q kokoro soundfile scipy numpy piper-tts edge-tts gTTS
-      - run: python voices.py 2>&1 | tee out/voices.log
+      - run: set -o pipefail; python voices.py 2>&1 | tee out/voices.log
       - name: Save samples
         if: always()
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add out voices && git commit -qm "Voice samples" && git push || true
+          git add -f out && git commit -qm "Voice samples" && git push
