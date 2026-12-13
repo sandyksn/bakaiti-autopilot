@@ -1,0 +1,198 @@
+{
+ "name": "ai_team_6_steps",
+ "style": "flow",
+ "tune": [
+  196,
+  0.25,
+  [
+   1,
+   1.5,
+   2,
+   1.5,
+   1.25,
+   1.5
+  ]
+ ],
+ "title": [
+  "APNA CHANNEL",
+  "AI SE CHALAO"
+ ],
+ "hub": "AI Team",
+ "names": [
+  "Research",
+  "Script",
+  "Voice",
+  "Video",
+  "Check",
+  "Upload"
+ ],
+ "panels": [
+  [
+   "TOPIC RESEARCH",
+   [
+    [
+     "Animal facts",
+     "idea"
+    ],
+    [
+     "Space quiz",
+     "idea"
+    ],
+    [
+     "Facts verify",
+     "done"
+    ]
+   ]
+  ],
+  [
+   "SCRIPT WRITER",
+   [
+    [
+     "Hook: pehle 3 sec",
+     "1"
+    ],
+    [
+     "Hinglish kahani",
+     "2"
+    ],
+    [
+     "End mein sawaal",
+     "3"
+    ]
+   ]
+  ],
+  [
+   "HINDI VOICE",
+   [
+    [
+     "Kokoro model",
+     "free"
+    ],
+    [
+     "Alag character",
+     "yes"
+    ],
+    [
+     "Captions sync",
+     "yes"
+    ]
+   ]
+  ],
+  [
+   "VIDEO MAKER",
+   [
+    [
+     "Vertical 9:16",
+     "1080p"
+    ],
+    [
+     "Animation",
+     "code"
+    ],
+    [
+     "Music + SFX",
+     "own"
+    ]
+   ]
+  ],
+  [
+   "QUALITY CHECK",
+   [
+    [
+     "Video khulta hai",
+     "ok"
+    ],
+    [
+     "Awaaz hai",
+     "ok"
+    ],
+    [
+     "Aapki HAAN",
+     "last"
+    ]
+   ]
+  ],
+  [
+   "AUTO UPLOAD",
+   [
+    [
+     "YouTube",
+     "Shorts"
+    ],
+    [
+     "Instagram",
+     "Reels"
+    ],
+    [
+     "Facebook",
+     "Reels"
+    ]
+   ]
+  ]
+ ],
+ "scenes": [
+  [
+   "hub",
+   "MEET YOUR AI TEAM",
+   "Ek AI team jo aapka channel chalaye",
+   "एक ए आई टीम, जो आपका चैनल चलाए।",
+   "hm_omega"
+  ],
+  [
+   "team",
+   "6 KAAM, 1 TEAM",
+   "Chhe kaam, aur aapko bas HAAN bolna hai",
+   "छह काम, और आपको बस हाँ बोलना है।",
+   "hm_omega"
+  ],
+  [
+   0,
+   "01 / 06 · RESEARCH",
+   "Pehle topic dhoondhta hai aur facts check karta hai",
+   "पहले टॉपिक ढूँढता है, और फ़ैक्ट्स चेक करता है।",
+   "hm_omega"
+  ],
+  [
+   1,
+   "02 / 06 · SCRIPT",
+   "Phir script likhta hai, dhamakedaar hook ke saath",
+   "फिर स्क्रिप्ट लिखता है, धमाकेदार शुरुआत के साथ।",
+   "hm_omega"
+  ],
+  [
+   2,
+   "03 / 06 · VOICE",
+   "Free AI model se Hindi voiceover banta hai",
+   "फ्री ए आई मॉडल से हिंदी वॉइसओवर बनता है।",
+   "hm_omega"
+  ],
+  [
+   3,
+   "04 / 06 · VIDEO",
+   "Animation, captions aur music, sab code se",
+   "एनिमेशन, कैप्शन और म्यूज़िक, सब कोड से।",
+   "hm_omega"
+  ],
+  [
+   4,
+   "05 / 06 · CHECK",
+   "Video check hoti hai, aur aap HAAN bolte ho",
+   "वीडियो चेक होती है, और आप हाँ बोलते हो।",
+   "hm_omega"
+  ],
+  [
+   5,
+   "06 / 06 · UPLOAD",
+   "Aur tay time par teeno platforms pe upload",
+   "और तय समय पर, तीनों प्लेटफ़ॉर्म पर अपलोड।",
+   "hm_omega"
+  ],
+  [
+   "all",
+   "YOUR AI TEAM",
+   "Aisi aur videos ke liye follow kar lo",
+   "ऐसी और वीडियो के लिए, फ़ॉलो कर लो।",
+   "hm_omega"
+  ]
+ ]
+}
